@@ -1,3 +1,11 @@
+
+📄 **[Video and Original PDF Notes from Google Drive](https://drive.google.com/drive/folders/1CTbOWFDnh_-w-jOH34H7oNbVJph9VJNR?usp=sharing)**
+
+
+
+
+
+
 # Interview Questions & Solutions: Mathematics, Probability & Statistics
 
 A comprehensive guide covering foundational concepts in linear algebra, calculus, probability theory, and statistical inference for data science and machine learning interviews.
